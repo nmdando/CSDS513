@@ -1,2 +1,1 @@
-# CSDS513
-code for CSDS project
+Data was generated using the make_blobs function from sklearn.datasets. Sample size was 300, 4 centers, and random state was 42. The Kmeans models were produced using the Kmeans function from sklearn.cluster. Plots were created from matplotlib.pyplot. 
